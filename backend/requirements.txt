@@ -7,3 +7,4 @@ pydantic-settings==2.5.2
 httpx==0.27.2
 PyJWT==2.9.0
 groq==0.11.0
+psycopg2-binary==2.9.10
